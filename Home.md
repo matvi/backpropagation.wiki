@@ -1,7 +1,8 @@
 Welcome to the backpropagation wiki!
 
-backpropagation
-This scrip is a straight forward backpropagation algorithm that solves the XOR gate.
+Backpropagation
+
+This script is a straight forward backpropagation algorithm that solves the XOR gate.
 
 Trying to understand how backpropagation works I wrote a straight forward script to try to understand it before writing a generalized algorithm.
 
